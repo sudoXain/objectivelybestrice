@@ -1,0 +1,136 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "type": "kitty-icat",
+    "source": "/home/xain/Pictures/neir04.png",
+    "width": 36,
+    "height": 18,
+    "padding": {
+      "top": 0,
+      "left": 1,
+      "right": 2
+    }
+  },
+  "display": {
+    "separator": " ",
+    "brightColor": false,
+    "constants": [
+      "\u001b[90m➔\u001b[0m "
+    ],
+    "key": {
+      "type": "both-1",
+      "width": 13
+    },
+    "color": {
+      "keys": "dim_white",
+      "title": "white",
+      "separator": "light_black",
+      "output": "white"
+    },
+    "duration": {
+      "abbreviation": true
+    }
+  },
+  "modules": [
+    //"title",
+    //{
+      //"type": "separator",
+      //"outputColor": "light_black"
+    //},
+    {
+      "type": "custom",
+      "format": "╭────────────── CORE SYSTEM ─────────────╮",
+      "outputColor": "light_black"
+    },
+    {
+      "type": "os",
+      "key": "Platform",
+      "format": "{$1}{name}"
+    },
+    {
+      "type": "host",
+      "key": "Machine",
+      "format": "{$1}Lenovo V14 G3"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel",
+      "format": "{$1}{release}"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime",
+      "format": "{$1}{formatted}"
+    },
+    {
+      "type": "packages",
+      "key": "Pkgs",
+      "format": "{$1}{all}"
+    },
+    {
+      "type": "shell",
+      "key": "Shell",
+      "format": "{$1}{process-name} {version}"
+    },
+    {
+      "type": "custom",
+      "format": "├──────────────── SILICON ───────────────┤",
+      "outputColor": "light_black"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "format": "{$1}i5-1235U @ {freq-max}"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "format": "{$1}{name} @ {frequency}"
+    },
+    {
+      "type": "memory",
+      "key": "RAM",
+      "format": "{$1}{used} / {total} ({percentage})"
+    },
+    {
+      "type": "disk",
+      "key": "Disk",
+      "format": "{$1}{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "battery",
+      "key": "Power",
+      "format": "{$1}{capacity} [{status}]"
+    },
+    {
+      "type": "custom",
+      "format": "├─────────────── INTERFACE ──────────────┤",
+      "outputColor": "light_black"
+    },
+    {
+      "type": "de",
+      "key": "DE",
+      "format": "{$1}{pretty-name} {version}"
+    },
+    {
+      "type": "wm",
+      "key": "WM",
+      "format": "{$1}{pretty-name}"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal",
+      "format": "{$1}{process-name} {version}"
+    },
+    {
+      "type": "terminalfont",
+      "key": "Font",
+      "format": "{$1}{name}"
+    },
+    {
+      "type": "custom",
+      "format": "╰────────────────────────────────────────╯",
+      "outputColor": "light_black"
+    }
+  ]
+}
