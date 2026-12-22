@@ -2,7 +2,7 @@
   "$schema": "https://github.com",
   "logo": {
     "type": "kitty-icat",
-    "source": "/home/xain/Pictures/neir04.png",
+    "source": "/$HOME/.config/fastfetch/neir.png",
     "width": 36,
     "height": 18,
     "padding": {
